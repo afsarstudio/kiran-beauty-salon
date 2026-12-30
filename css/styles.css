@@ -2131,6 +2131,20 @@ dialog::backdrop {
     display: inline-flex;
   }
 
+  .hero-left {
+    position: relative;
+    z-index: 4;
+  }
+
+  .hero-left::before {
+    content: '';
+    position: absolute;
+    inset: -24px -16px -24px -32px;
+    background: radial-gradient(ellipse at 30% 45%, rgba(246, 239, 232, 0.88) 0%, rgba(246, 239, 232, 0.45) 60%, transparent 100%);
+    pointer-events: none;
+    z-index: -1;
+  }
+
   .signature-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -2181,54 +2195,184 @@ dialog::backdrop {
   }
 
   .hero {
-    min-height: 760px;
-    padding-top: 118px;
+    min-height: auto;
+    padding-top: 102px;
+    padding-bottom: 28px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
   }
 
-  .hero-portrait-wrap {
-    inset: 255px 0 0 0;
+  .utility-inner {
+    min-height: 30px;
+    font-size: 0.7rem;
   }
 
-  .hero-portrait {
-    object-position: center 12%;
-    mask-image: linear-gradient(to bottom, transparent 0%, black 22%, black 100%);
-    -webkit-mask-image: linear-gradient(to bottom, transparent 0%, black 22%, black 100%);
+  .nav-inner {
+    min-height: 60px;
+  }
+
+  .brand-name {
+    font-size: 1.6rem;
+  }
+
+  .btn-outline-sm {
+    padding: 8px 16px;
+    font-size: 0.78rem;
   }
 
   .hero-grid {
-    grid-template-columns: 1fr;
-    padding-top: 10px;
-    gap: 16px;
+    display: contents;
   }
 
-  .hero-right {
-    flex-direction: row;
-    align-items: flex-end;
-    min-height: auto;
-    margin-top: auto;
-    padding-top: 190px;
+  .hero-left {
+    order: 1;
+    position: relative;
+    z-index: 3;
+    width: min(100% - 32px, var(--container-max));
+    margin-inline: auto;
+    padding-top: 8px;
   }
 
-  .reel-card {
-    width: 124px;
+  .hero-left::before {
+    display: none;
+  }
+
+  .hero-title {
+    font-size: clamp(2.15rem, 9.6vw, 2.75rem);
+    margin-bottom: 12px;
+  }
+
+  .hero-subtitle {
+    font-size: 0.9rem;
+    max-width: 100%;
+    margin-bottom: 20px;
+    color: var(--ink-secondary);
   }
 
   .hero-circle-btn {
-    width: 118px;
-    height: 118px;
-    font-size: 0.76rem;
+    width: auto;
+    height: auto;
+    padding: 13px 26px;
+    border-radius: var(--radius-pill);
+    flex-direction: row;
+    gap: 8px;
+    background: var(--ink-primary);
+    border-color: var(--ink-primary);
+    color: var(--bg-white);
+    font-size: 0.86rem;
+    box-shadow: 0 10px 24px rgba(23, 20, 18, 0.16);
+  }
+
+  .hero-circle-btn br {
+    display: none;
+  }
+
+  .circle-btn-label {
+    white-space: nowrap;
+  }
+
+  .hero-portrait-wrap {
+    order: 2;
+    position: relative;
+    inset: auto;
+    margin: 22px 16px 0;
+    width: calc(100% - 32px);
+    border-radius: 22px;
+    overflow: hidden;
+    box-shadow: 0 18px 46px rgba(23, 20, 18, 0.12);
+    background: #E9DDD1;
+    z-index: 2;
+  }
+
+  .hero-portrait {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: center 15%;
+    mask-image: none;
+    -webkit-mask-image: none;
   }
 
   .hero-watermark {
-    bottom: 116px;
+    order: 3;
+    position: relative;
+    left: auto;
+    bottom: auto;
+    transform: none;
+    margin: -18px 0 4px;
+    padding-inline: 16px;
+    z-index: 3;
+    pointer-events: none;
   }
 
   .hero-watermark span {
-    font-size: clamp(2.8rem, 13.5vw, 4.4rem);
+    font-size: clamp(2.6rem, 12.2vw, 3.8rem);
+    color: rgba(255, 255, 255, 0.88);
+    text-shadow: 0 2px 16px rgba(23, 20, 18, 0.08);
+  }
+
+  .hero-right {
+    order: 4;
+    position: relative;
+    z-index: 3;
+    width: min(100% - 32px, var(--container-max));
+    margin-inline: auto;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    min-height: auto;
+    padding-top: 10px;
+  }
+
+  .reel-card {
+    flex-direction: row;
+    align-items: center;
+    width: auto;
+    padding: 7px 14px 7px 7px;
+    gap: 10px;
+    margin-top: 0;
+    border-radius: 14px;
+  }
+
+  .reel-thumb-wrap {
+    width: 58px;
+    height: 44px;
+    aspect-ratio: auto;
+    border-radius: 9px;
+    flex-shrink: 0;
+  }
+
+  .reel-play {
+    width: 24px;
+    height: 24px;
+  }
+
+  .reel-play svg {
+    width: 11px;
+    height: 11px;
+  }
+
+  .reel-caption {
+    text-align: left;
+    font-size: 0.72rem;
+  }
+
+  .hero-script-accent {
+    font-size: clamp(2.1rem, 8.5vw, 2.7rem);
+    margin: 0 4px 0 0;
+    transform: rotate(-4deg);
+    white-space: nowrap;
   }
 
   .hero-meta-strip {
+    order: 5;
     justify-content: center;
+    flex-direction: column;
+    gap: 8px;
+    padding-top: 18px;
   }
 
   .hero-services-hint {
