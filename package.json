@@ -5,6 +5,7 @@
   "description": "Modern editorial luxury website for Kiran Beauty Salon",
   "scripts": {
     "dev": "node server.js",
+    "build": "node build.js",
     "start": "node server.js"
   }
 }

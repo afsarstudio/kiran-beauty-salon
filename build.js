@@ -1,0 +1,19 @@
+const fs = require('fs');
+const path = require('path');
+
+const ROOT = __dirname;
+const DIST = path.join(ROOT, 'dist');
+const ITEMS = ['index.html', 'css', 'js', 'assets'];
+
+fs.rmSync(DIST, { recursive: true, force: true });
+fs.mkdirSync(DIST, { recursive: true });
+
+for (const item of ITEMS) {
+  const src = path.join(ROOT, item);
+  const dest = path.join(DIST, item);
+  if (fs.existsSync(src)) {
+    fs.cpSync(src, dest, { recursive: true });
+  }
+}
+
+console.log('Built static site into dist/');
