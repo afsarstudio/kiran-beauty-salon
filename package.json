@@ -1,0 +1,10 @@
+{
+  "name": "kiran-beauty-salon",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Modern editorial luxury website for Kiran Beauty Salon",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js"
+  }
+}

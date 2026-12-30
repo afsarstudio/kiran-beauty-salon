@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kiran Beauty Salon — Bridal, Hair &amp; Skin Studio</title>
+  <meta name="description" content="Kiran Beauty Salon is a 4.5★ rated beauty parlour offering bridal makeup, blow dry &amp; hair styling, acne treatments, body waxing, coloring, keratin care, and luxury skin rituals. Opens daily at 11 AM.">
+  <meta name="theme-color" content="#F5EFE9">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Top Utility Bar & Sticky Editorial Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="utility-bar">
+      <div class="container utility-inner">
+        <span class="utility-item">
+          <svg class="icon-xs" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.9 6.26L22 9.27l-5 4.87L18.18 22 12 18.56 5.82 22 7 14.14l-5-4.87 7.1-1.01L12 2z" fill="currentColor"/></svg>
+          <strong>4.5</strong>&nbsp;(427 Google Reviews) · Beauty Parlour
+        </span>
+        <div class="utility-right">
+          <span class="utility-item">
+            <svg class="icon-xs" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            Opens Daily · 11:00 AM
+          </span>
+          <a href="#contact" class="utility-item utility-link">Directions &amp; Hours</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="nav-wrapper">
+      <div class="container nav-inner">
+        <a href="#home" class="brand" aria-label="Kiran Beauty Salon Home">
+          <span class="brand-name">Kiran</span>
+          <span class="brand-sub">Beauty Salon</span>
+        </a>
+
+        <nav class="primary-nav" aria-label="Primary Navigation">
+          <a href="#home" class="nav-link is-active">Home</a>
+          <a href="#signature" class="nav-link">Specialties</a>
+          <a href="#services" class="nav-link">Services</a>
+          <a href="#lookbook" class="nav-link">Lookbook</a>
+          <a href="#studio" class="nav-link">Studio</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="nav-actions">
+          <button type="button" class="btn btn-outline-sm" command="show-modal" commandfor="bookingDialog" data-open-booking="General Consultation">
+            Get in Touch
+          </button>
+          <button type="button" class="menu-toggle" id="menuToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileDrawer">
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog id="mobileDrawer" class="mobile-drawer" closedby="any" aria-label="Mobile Navigation">
+    <div class="drawer-inner">
+      <div class="drawer-head">
+        <a href="#home" class="brand" data-close-drawer>
+          <span class="brand-name">Kiran</span>
+          <span class="brand-sub">Beauty Salon</span>
+        </a>
+        <button type="button" class="icon-btn" id="drawerClose" aria-label="Close navigation menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <nav class="drawer-links" aria-label="Mobile links">
+        <a href="#home" data-close-drawer>Home</a>
+        <a href="#signature" data-close-drawer>Specialties</a>
+        <a href="#services" data-close-drawer>Services Menu</a>
+        <a href="#lookbook" data-close-drawer>Lookbook Gallery</a>
+        <a href="#studio" data-close-drawer>Our Studio</a>
+        <a href="#reviews" data-close-drawer>Client Reviews</a>
+        <a href="#contact" data-close-drawer>Visit &amp; Hours</a>
+      </nav>
+      <div class="drawer-footer">
+        <p class="drawer-meta">★ 4.5 (427 Reviews) · Opens Daily 11:00 AM</p>
+        <button type="button" class="btn btn-solid full-width" data-close-drawer data-open-booking="Bridal & Party Makeup">
+          Book an Appointment
+        </button>
+      </div>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section class="hero" id="home" aria-labelledby="hero-heading">
+      <div class="hero-backdrop" aria-hidden="true"></div>
+      <div class="hero-portrait-wrap">
+        <img
+          src="assets/hero-portrait.jpg"
+          alt="Radiant Indian woman showcasing silky blowout hair and luminous soft-glam makeup at Kiran Beauty Salon"
+          class="hero-portrait"
+          width="1408"
+          height="768"
+          fetchpriority="high"
+        >
+      </div>
+
+      <!-- Oversized watermark across lower hero -->
+      <div class="hero-watermark" aria-hidden="true">
+        <span>beauty studio</span>
+      </div>
+
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <h1 id="hero-heading" class="hero-title">
+            Style That<br>
+            Feels Like You<br>
+            Every Day
+          </h1>
+          <p class="hero-subtitle">
+            At Kiran Beauty Salon, our experienced artists craft bridal glam, glossy blowouts, and restorative skin treatments that bring out your natural radiance.
+          </p>
+
+          <button
+            type="button"
+            class="hero-circle-btn"
+            command="show-modal"
+            commandfor="bookingDialog"
+            data-open-booking="Signature Salon Appointment"
+          >
+            <span class="circle-btn-label">Book an<br>Appointment</span>
+            <span class="circle-btn-arrow" aria-hidden="true">↗</span>
+          </button>
+        </div>
+
+        <div class="hero-right">
+          <button
+            type="button"
+            class="reel-card"
+            id="openReelBtn"
+            command="show-modal"
+            commandfor="reelDialog"
+            aria-label="Preview Kiran Beauty Salon story and transformations"
+          >
+            <span class="reel-thumb-wrap">
+              <img
+                src="assets/bridal-mirror.jpg"
+                alt="Bridal transformation showcase"
+                class="reel-thumb"
+                width="400"
+                height="300"
+              >
+              <span class="reel-play" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" width="14" height="14"><path d="M8 5.5v13l11-6.5z"/></svg>
+              </span>
+            </span>
+            <span class="reel-caption">Your Style, Our<br>Craft</span>
+          </button>
+
+          <div class="hero-script-accent" aria-hidden="true">Luxe Care</div>
+        </div>
+      </div>
+
+      <!-- Subtle mobile/desktop bottom proof bar inside hero -->
+      <div class="container hero-meta-strip">
+        <div class="rating-pill">
+          <span class="rating-stars" aria-hidden="true">★★★★★</span>
+          <span><strong>4.5 / 5</strong> from <strong>427</strong> Google reviews</span>
+        </div>
+        <span class="hero-services-hint">Acne Treatments · Blow Dry · Body Waxing · Bridal</span>
+      </div>
+    </section>
+
+    <!-- SIGNATURE 3-CARD ROW -->
+    <section class="section signature-section" id="signature" aria-labelledby="signature-heading">
+      <div class="container">
+        <div class="section-header center reveal-up">
+          <p class="eyebrow">( CARING HANDS, EXPERT ARTISTRY )</p>
+          <h2 id="signature-heading" class="section-title">
+            Premium Beauty Services<br>for Your Signature Look
+          </h2>
+        </div>
+
+        <div class="signature-grid">
+          <!-- Card 1: Bridal Makeup -->
+          <article class="sig-card reveal-up" data-service-trigger="bridal-makeup">
+            <div class="sig-card-media">
+              <img
+                src="assets/card-bridal.jpg"
+                alt="Bridal makeup look with kundan maang tikka and soft glowing finish"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="sig-card-content">
+              <span class="pill-tag">Bridal Studio</span>
+              <h3 class="sig-card-title">Bridal &amp; Glam<br>Makeup</h3>
+              <p class="sig-card-text">
+                Timeless HD &amp; airbrush bridal looks tailored to your attire, lighting, and natural skin tone.
+              </p>
+              <button type="button" class="round-arrow-btn" data-service-detail="bridal-makeup" aria-label="Explore Bridal and Glam Makeup details">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 2: Hair & Blow Dry -->
+          <article class="sig-card reveal-up" data-service-trigger="blow-dry">
+            <div class="sig-card-media">
+              <img
+                src="assets/card-hair.jpg"
+                alt="Silky glossy chocolate-brown blowout hair styling"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="sig-card-content">
+              <span class="pill-tag">Expert Stylists</span>
+              <h3 class="sig-card-title">Precision Hair<br>&amp; Blow Dry</h3>
+              <p class="sig-card-text">
+                Signature salon blowouts, tailored cuts, and smoothing rituals designed for effortless shine.
+              </p>
+              <button type="button" class="round-arrow-btn" data-service-detail="blow-dry" aria-label="Explore Precision Hair and Blow Dry details">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <!-- Card 3: Acne & Skin Treatments -->
+          <article class="sig-card reveal-up" data-service-trigger="acne-treatments">
+            <div class="sig-card-media">
+              <img
+                src="assets/card-skin.jpg"
+                alt="Luminous clear radiant skin from luxury facial and acne care"
+                width="1200"
+                height="900"
+                loading="lazy"
+              >
+            </div>
+            <div class="sig-card-content">
+              <span class="pill-tag">Skin Rituals</span>
+              <h3 class="sig-card-title">Acne &amp; Skin<br>Treatments</h3>
+              <p class="sig-card-text">
+                Targeted purifying facials, calming acne care, and barrier-loving glow therapy for clear skin.
+              </p>
+              <button type="button" class="round-arrow-btn" data-service-detail="acne-treatments" aria-label="Explore Acne and Skin Treatments details">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- WE OFFER / SERVICES INTERACTIVE LIST -->
+    <section class="section services-section" id="services" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="watermark-heading reveal-up">
+          <span class="bg-word" aria-hidden="true">services</span>
+          <span class="script-word" aria-hidden="true">We Offer</span>
+          <h2 id="services-heading" class="sr-only">Services We Offer</h2>
+          <p class="services-lead">
+            Expert Care for Every Hair Type,<br>Skin Tone and Celebration
+          </p>
+        </div>
+
+        <!-- Subtle category filter pills -->
+        <div class="filter-row" role="tablist" aria-label="Filter services by category">
+          <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">All Rituals</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="hair">Hair</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="skin">Skin &amp; Body</button>
+          <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="bridal">Bridal &amp; Glam</button>
+        </div>
+
+        <div class="services-list" id="servicesList">
+          <!-- Rendered / hydrated by js/main.js with full semantic fallback below -->
+          <div class="service-row" data-category="hair" data-service-id="haircuts">
+            <div class="service-thumb">
+              <img src="assets/card-hair.jpg" alt="Precision haircut styling" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Haircuts</h3>
+              </div>
+              <p>Precision cuts, layers, and trims tailored to your face shape, texture, and everyday routine.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">45 mins</span>
+              <button type="button" class="btn-row" data-service-detail="haircuts">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row is-active" data-category="hair" data-service-id="coloring">
+            <div class="service-thumb">
+              <img src="assets/hair-ritual.jpg" alt="Glossy hair coloring and highlight application" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Coloring</h3>
+              </div>
+              <p>Balayage, global gloss, soft highlights, and root touch-ups crafted with gentle, hair-loving formulas.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">90–150 mins</span>
+              <button type="button" class="btn-row" data-service-detail="coloring">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="hair" data-service-id="blow-dry">
+            <div class="service-thumb">
+              <img src="assets/hero-portrait.jpg" alt="Signature salon blow dry finish" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Blow Dry &amp; Styling</h3>
+                <span class="popular-dot">Popular</span>
+              </div>
+              <p>Bouncy salon blowouts, sleek straight finishes, and romantic waves built to last from day to evening.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">45 mins</span>
+              <button type="button" class="btn-row" data-service-detail="blow-dry">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="skin" data-service-id="acne-treatments">
+            <div class="service-thumb">
+              <img src="assets/skin-ritual.jpg" alt="Acne treatment skincare serum ritual" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Acne Treatments</h3>
+                <span class="popular-dot">Popular</span>
+              </div>
+              <p>Gentle deep-pore cleansing, soothing botanical masks, and clarifying rituals for calm, balanced skin.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">60 mins</span>
+              <button type="button" class="btn-row" data-service-detail="acne-treatments">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="skin" data-service-id="body-waxing">
+            <div class="service-thumb">
+              <img src="assets/card-skin.jpg" alt="Smooth radiant skin care after body waxing" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Body Waxing</h3>
+                <span class="popular-dot">Popular</span>
+              </div>
+              <p>Hygienic Rica &amp; sensitive-skin waxing rituals leaving skin silky smooth with calming post-wax care.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">45–75 mins</span>
+              <button type="button" class="btn-row" data-service-detail="body-waxing">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="hair" data-service-id="keratin-care">
+            <div class="service-thumb">
+              <img src="assets/hair-ritual.jpg" alt="Keratin smoothing and hair spa treatment" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Keratin Care</h3>
+              </div>
+              <p>Smoothing keratin and bond-repair spa rituals for mirror-like shine and frizz-free manageability.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">120–180 mins</span>
+              <button type="button" class="btn-row" data-service-detail="keratin-care">Read More</button>
+            </div>
+          </div>
+
+          <div class="service-row" data-category="bridal" data-service-id="bridal-makeup">
+            <div class="service-thumb">
+              <img src="assets/bridal-mirror.jpg" alt="Indian bridal makeup with antique mirror" width="320" height="220" loading="lazy">
+            </div>
+            <div class="service-info">
+              <div class="service-title-line">
+                <span class="sparkle" aria-hidden="true">✧</span>
+                <h3>Bridal &amp; Party Makeup</h3>
+              </div>
+              <p>Complete bridal artistry, engagement glam, saree draping, hair styling, and pre-bridal glow packages.</p>
+            </div>
+            <div class="service-action">
+              <span class="service-duration">150–210 mins</span>
+              <button type="button" class="btn-row" data-service-detail="bridal-makeup">Read More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- LOOKBOOK & SALON GALLERY -->
+    <section class="section lookbook-section" id="lookbook" aria-labelledby="lookbook-heading">
+      <div class="container">
+        <div class="lookbook-head reveal-up">
+          <div>
+            <p class="eyebrow">( INSIDE KIRAN BEAUTY SALON )</p>
+            <h2 id="lookbook-heading" class="section-title">Bridal Moments &amp;<br>Studio Aesthetic</h2>
+          </div>
+          <p class="lookbook-desc">
+            Warm arched mirrors, calm blush interiors, and attentive artistry designed to make every bride and everyday guest feel effortlessly pampered.
+          </p>
+        </div>
+
+        <div class="lookbook-grid">
+          <figure class="look-item look-item-featured reveal-up" data-lightbox-index="0" tabindex="0" role="button" aria-label="View Bridal Mirror Portrait larger">
+            <img src="assets/bridal-mirror.jpg" alt="Indian bride in crimson embroidered lehenga admiring her makeup in a gold antique mirror" width="1200" height="900" loading="lazy">
+            <figcaption>
+              <span class="cap-tag">Signature Bridal</span>
+              <span class="cap-title">Royal Crimson Bridal Glam</span>
+            </figcaption>
+          </figure>
+
+          <figure class="look-item reveal-up" data-lightbox-index="1" tabindex="0" role="button" aria-label="View Salon Interior larger">
+            <img src="assets/salon-interior.jpg" alt="Kiran Beauty Salon warm wood arched mirrors and dusty-blush velvet styling chairs" width="1200" height="900" loading="lazy">
+            <figcaption>
+              <span class="cap-tag">The Space</span>
+              <span class="cap-title">Warm Modern Studio Interior</span>
+            </figcaption>
+          </figure>
+
+          <figure class="look-item reveal-up" data-lightbox-index="2" tabindex="0" role="button" aria-label="View Hair Ritual larger">
+            <img src="assets/hair-ritual.jpg" alt="Stylist applying glossy keratin and color serum to silky hair" width="1200" height="900" loading="lazy">
+            <figcaption>
+              <span class="cap-tag">Hair Studio</span>
+              <span class="cap-title">Gloss, Color &amp; Keratin Care</span>
+            </figcaption>
+          </figure>
+
+          <figure class="look-item reveal-up" data-lightbox-index="3" tabindex="0" role="button" aria-label="View Skincare Spa Ritual larger">
+            <img src="assets/skin-ritual.jpg" alt="Botanical amber serums and luxury facial brush flatlay on cream travertine" width="1200" height="900" loading="lazy">
+            <figcaption>
+              <span class="cap-tag">Skin Sanctuary</span>
+              <span class="cap-title">Restorative Acne &amp; Glow Care</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- STUDIO & CRAFT SPOTLIGHT -->
+    <section class="section studio-section" id="studio" aria-labelledby="studio-heading">
+      <div class="container studio-grid">
+        <div class="studio-visual reveal-up">
+          <div class="studio-arch-card">
+            <img
+              src="assets/studio-founder.jpg"
+              alt="Lead beauty artist and bridal specialist at Kiran Beauty Salon"
+              width="900"
+              height="1200"
+              loading="lazy"
+            >
+            <div class="studio-badge-card">
+              <span class="badge-name">Kiran Beauty Studio</span>
+              <span class="badge-role">Bridal · Hair · Skin Specialists</span>
+            </div>
+          </div>
+          <div class="studio-floating-stat" aria-hidden="true">
+            <span class="stat-num">4.5</span>
+            <span class="stat-label">Google Rating<br>427+ Reviews</span>
+          </div>
+        </div>
+
+        <div class="studio-copy reveal-up">
+          <p class="eyebrow">( EXPERTS BEHIND EVERY RADIANT LOOK )</p>
+          <h2 id="studio-heading" class="section-title">
+            Warm Hospitality Meets<br>Modern Beauty Craft
+          </h2>
+          <p class="studio-lead">
+            From your first bridal consultation to a quick weekday blow dry or soothing acne treatment, every visit is unhurried, hygienic, and completely personalized.
+          </p>
+
+          <div class="pillars-list">
+            <div class="pillar-item">
+              <span class="pillar-index">01</span>
+              <div>
+                <h3>Skin-First Prep &amp; Hygiene</h3>
+                <p>Sanitized tools, single-use waxing essentials, and gentle dermatologist-inspired skin prep before every treatment.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-index">02</span>
+              <div>
+                <h3>Customized Indian Bridal Artistry</h3>
+                <p>Balanced undertones, seamless crease-free bases, and draping tailored to long wedding celebrations and flash photography.</p>
+              </div>
+            </div>
+            <div class="pillar-item">
+              <span class="pillar-index">03</span>
+              <div>
+                <h3>Effortless Daily Hours</h3>
+                <p>Open daily starting 11:00 AM with smooth pre-booked slots for bridal parties, hair makeovers, and self-care sessions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="studio-actions">
+            <button type="button" class="btn btn-solid" command="show-modal" commandfor="bookingDialog" data-open-booking="Bridal Consultation">
+              Schedule a Consultation
+            </button>
+            <a href="#services" class="btn btn-text">Explore Full Menu →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="section reviews-section" id="reviews" aria-labelledby="reviews-heading">
+      <div class="container">
+        <div class="reviews-header reveal-up">
+          <span class="bg-word reviews-bg-word" aria-hidden="true">testimonials</span>
+          <p class="eyebrow">( TRUSTED BY 427+ GOOGLE GUESTS )</p>
+          <h2 id="reviews-heading" class="section-title">
+            Guests Who Loved<br>Their Radiant Glow
+          </h2>
+          <p class="reviews-meta">
+            <span class="rating-stars" aria-hidden="true">★★★★★</span>
+            <strong>4.5</strong> average across <strong>427</strong> reviews on Google
+          </p>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <h3>Warm Atmosphere</h3>
+            </div>
+            <p class="review-text">
+              From the calming interiors to my final blowout, everything felt effortless. The staff takes genuine care and listens closely to exactly what you want.
+            </p>
+            <div class="review-footer">
+              <div>
+                <strong>Priya S.</strong>
+                <span>Blow Dry &amp; Styling</span>
+              </div>
+              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <h3>Dream Bridal Makeup</h3>
+            </div>
+            <p class="review-text">
+              My bridal look stayed fresh and glowing through every single ceremony. Soft, natural, never cakey — everyone kept asking where I got my makeup done!
+            </p>
+            <div class="review-footer">
+              <div>
+                <strong>Anjali M.</strong>
+                <span>Bridal Makeup</span>
+              </div>
+              <span class="review-stars" aria-label="5 out of 5 stars">★★★★★</span>
+            </div>
+          </article>
+
+          <article class="review-card reveal-up">
+            <div class="review-top">
+              <span class="quote-mark" aria-hidden="true">“</span>
+              <h3>Gentle &amp; Hygienic Care</h3>
+            </div>
+            <p class="review-text">
+              Their acne treatment and body waxing service are so gentle and clean. My skin looked noticeably calmer after just two visits — truly my go-to parlour.
+            </p>
+            <div class="review-footer">
+              <div>
+                <strong>Neha K.</strong>
+                <span>Acne Treatment &amp; Waxing</span>
+              </div>
+              <span class="review-stars" aria-label="4.5 out of 5 stars">★★★★★</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- FINAL BOOKING CTA BANNER -->
+    <section class="section cta-section" id="contact" aria-labelledby="cta-heading">
+      <div class="container">
+        <div class="cta-panel reveal-up">
+          <span class="cta-script" aria-hidden="true">Ready to Glow?</span>
+          <h2 id="cta-heading" class="cta-title">Reserve Your Chair at<br>Kiran Beauty Salon</h2>
+          <p class="cta-sub">
+            Open daily from <strong>11:00 AM</strong> · Walk-ins welcome when slots permit, advance booking recommended for bridal &amp; weekend appointments.
+          </p>
+          <div class="cta-buttons">
+            <button type="button" class="btn btn-solid" command="show-modal" commandfor="bookingDialog" data-open-booking="Signature Salon Appointment">
+              Book Appointment
+            </button>
+            <a href="#services" class="btn btn-outline">Browse Services</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- DARK LUXURY FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-hero">
+        <p class="footer-tagline">Where Beauty Becomes a Ritual</p>
+        <div class="footer-rating-badge">
+          <span class="rating-stars" aria-hidden="true">★★★★★</span>
+          <span>4.5 ★ · 427 Google Reviews</span>
+        </div>
+      </div>
+
+      <div class="footer-grid">
+        <div class="footer-col">
+          <div class="brand brand-light">
+            <span class="brand-name">Kiran</span>
+            <span class="brand-sub">Beauty Salon</span>
+          </div>
+          <p class="footer-about">
+            A calm, modern beauty parlour dedicated to effortless hair styling, restorative skin care, hygienic body waxing, and timeless Indian bridal makeup.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Services</h3>
+          <ul class="footer-links">
+            <li><button type="button" class="footer-link-btn" data-service-detail="bridal-makeup">Bridal &amp; Party Makeup</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-detail="blow-dry">Blow Dry &amp; Styling</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-detail="acne-treatments">Acne Treatments</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-detail="body-waxing">Body Waxing</button></li>
+            <li><button type="button" class="footer-link-btn" data-service-detail="coloring">Hair Coloring &amp; Keratin</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Visit &amp; Hours</h3>
+          <ul class="footer-meta-list">
+            <li><strong>Hours:</strong> Daily from 11:00 AM</li>
+            <li><strong>Category:</strong> Beauty Parlour</li>
+            <li><strong>Rating:</strong> 4.5 ★ on Google (427)</li>
+            <li><button type="button" class="footer-link-btn highlight-link" command="show-modal" commandfor="bookingDialog" data-open-booking="Call Back Request">Request Call Back →</button></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3 class="footer-heading">Bridal Offers &amp; Updates</h3>
+          <p class="footer-small">Get seasonal skincare tips &amp; early access to bridal slots.</p>
+          <form id="newsletterForm" class="newsletter-form" novalidate>
+            <div class="newsletter-field">
+              <label for="newsletterEmail" class="sr-only">Email address</label>
+              <input
+                type="email"
+                id="newsletterEmail"
+                name="email"
+                placeholder="you@example.com"
+                required
+                autocomplete="email"
+                data-error="newsletter-error"
+              >
+              <button type="submit" aria-label="Subscribe to updates">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="16" height="16" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+              </button>
+            </div>
+            <div id="newsletter-error" class="form-error form-error-dark">
+              <span role="img" aria-label="Error">!</span> Please enter a valid email address.
+            </div>
+            <p id="newsletterSuccess" class="form-success" hidden>Thank you — we’ll keep you posted on seasonal rituals.</p>
+          </form>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© <span id="currentYear">2026</span> Kiran Beauty Salon. All rights reserved.</span>
+        <div class="footer-bottom-links">
+          <a href="#home">Top ↑</a>
+          <a href="#services">Services</a>
+          <a href="#lookbook">Gallery</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- NATIVE MODAL 1: APPOINTMENT BOOKING DIALOG -->
+  <dialog id="bookingDialog" class="modal-dialog booking-dialog" closedby="any" aria-labelledby="bookingTitle">
+    <div class="modal-shell">
+      <div class="modal-header">
+        <div>
+          <span class="modal-eyebrow">Reserve Your Visit</span>
+          <h1 id="bookingTitle" class="modal-title">Book an Appointment</h1>
+        </div>
+        <form method="dialog">
+          <button type="submit" class="icon-btn" aria-label="Close booking dialog">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </form>
+      </div>
+
+      <form id="bookingForm" class="booking-form" novalidate>
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="bookName">Full Name</label>
+            <input type="text" id="bookName" name="name" placeholder="e.g., Priya Sharma" required autocomplete="name" autofocus data-error="bookNameError">
+            <div id="bookNameError" class="form-error">
+              <span role="img" aria-label="Error">!</span> Please enter your full name.
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="bookPhone">Phone / WhatsApp</label>
+            <input type="tel" id="bookPhone" name="phone" placeholder="10-digit mobile number" pattern="[0-9+\-\s]{10,15}" required autocomplete="tel" data-error="bookPhoneError">
+            <div id="bookPhoneError" class="form-error">
+              <span role="img" aria-label="Error">!</span> Enter a valid 10-digit phone number.
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bookService">Preferred Service</label>
+          <select id="bookService" name="service" required data-error="bookServiceError">
+            <option value="Signature Salon Appointment">Signature Salon Appointment</option>
+            <option value="Bridal & Party Makeup">Bridal &amp; Party Makeup</option>
+            <option value="Blow Dry & Styling">Blow Dry &amp; Styling</option>
+            <option value="Acne Treatments">Acne Treatments &amp; Facial</option>
+            <option value="Body Waxing">Body Waxing</option>
+            <option value="Haircuts">Precision Haircut</option>
+            <option value="Coloring">Hair Coloring &amp; Highlights</option>
+            <option value="Keratin Care">Keratin Care &amp; Hair Spa</option>
+            <option value="Bridal Consultation">Bridal Consultation</option>
+            <option value="General Consultation">General Consultation</option>
+            <option value="Call Back Request">Call Back Request</option>
+          </select>
+          <div id="bookServiceError" class="form-error">
+            <span role="img" aria-label="Error">!</span> Please select a service.
+          </div>
+        </div>
+
+        <div class="form-grid-2">
+          <div class="field">
+            <label for="bookDate">Preferred Date</label>
+            <input type="date" id="bookDate" name="date" required data-error="bookDateError">
+            <div id="bookDateError" class="form-error">
+              <span role="img" aria-label="Error">!</span> Please choose a preferred date.
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="bookTime">Preferred Time (From 11 AM)</label>
+            <select id="bookTime" name="time" required>
+              <option value="11:00 AM">11:00 AM</option>
+              <option value="12:30 PM">12:30 PM</option>
+              <option value="02:00 PM">02:00 PM</option>
+              <option value="03:30 PM">03:30 PM</option>
+              <option value="05:00 PM">05:00 PM</option>
+              <option value="06:30 PM">06:30 PM</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="bookNotes">Notes <span class="label-optional">(Optional)</span></label>
+          <textarea id="bookNotes" name="notes" rows="2" placeholder="Bridal event date, hair length, skin concerns, or special requests..."></textarea>
+        </div>
+
+        <div class="booking-submit-row">
+          <button type="submit" class="btn btn-solid full-width">Confirm Booking Request</button>
+        </div>
+        <p class="form-note">Requests are confirmed directly by the salon team during working hours (from 11:00 AM).</p>
+      </form>
+
+      <div id="bookingConfirmation" class="booking-confirmation" hidden>
+        <div class="confirm-icon" aria-hidden="true">✓</div>
+        <h2>Request Received</h2>
+        <p id="confirmSummary"></p>
+        <div class="confirm-actions">
+          <a id="whatsappLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-solid" hidden>Send on WhatsApp</a>
+          <form method="dialog">
+            <button type="submit" class="btn btn-outline">Done</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 2: SERVICE DETAIL DRAWER -->
+  <dialog id="serviceDialog" class="modal-dialog service-dialog" closedby="any" aria-labelledby="serviceDialogTitle">
+    <div class="modal-shell">
+      <div class="service-modal-media">
+        <img id="serviceDialogImg" src="assets/hair-ritual.jpg" alt="" width="760" height="440">
+        <form method="dialog" class="modal-float-close">
+          <button type="submit" class="icon-btn icon-btn-solid" aria-label="Close service details">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+          </button>
+        </form>
+      </div>
+      <div class="service-modal-body">
+        <div class="service-modal-meta">
+          <span id="serviceDialogCategory" class="pill-tag">Hair Studio</span>
+          <span id="serviceDialogDuration" class="service-duration">45 mins</span>
+        </div>
+        <h1 id="serviceDialogTitle" class="modal-title">Service Title</h1>
+        <p id="serviceDialogDesc" class="service-modal-desc"></p>
+        <h2 class="inclusions-heading">What’s Included</h2>
+        <ul id="serviceDialogList" class="inclusions-list"></ul>
+        <div class="service-modal-actions">
+          <button type="button" id="bookThisServiceBtn" class="btn btn-solid full-width">Book This Service</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 3: GALLERY LIGHTBOX -->
+  <dialog id="lightboxDialog" class="modal-dialog lightbox-dialog" closedby="any" aria-label="Gallery image viewer">
+    <div class="lightbox-shell">
+      <form method="dialog" class="lightbox-close">
+        <button type="submit" class="icon-btn icon-btn-solid" aria-label="Close lightbox">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </form>
+      <div class="lightbox-stage">
+        <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">‹</button>
+        <img id="lightboxImg" src="assets/bridal-mirror.jpg" alt="" width="1200" height="900">
+        <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">›</button>
+      </div>
+      <div class="lightbox-caption">
+        <span id="lightboxTag" class="pill-tag">Signature Bridal</span>
+        <p id="lightboxTitle"></p>
+      </div>
+    </div>
+  </dialog>
+
+  <!-- NATIVE MODAL 4: SALON STORY REEL -->
+  <dialog id="reelDialog" class="modal-dialog reel-dialog" closedby="any" aria-labelledby="reelTitle">
+    <div class="reel-shell">
+      <div class="reel-progress-bar" aria-hidden="true">
+        <span id="reelProgress"></span>
+      </div>
+      <form method="dialog" class="lightbox-close">
+        <button type="submit" class="icon-btn icon-btn-solid" aria-label="Close studio showcase">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="20" height="20" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </form>
+      <img id="reelStageImg" src="assets/bridal-mirror.jpg" alt="" width="900" height="675">
+      <div class="reel-overlay-info">
+        <span class="modal-eyebrow" id="reelSlideTag">Bridal Studio</span>
+        <h1 id="reelTitle" class="reel-slide-title">Your Style, Our Craft</h1>
+        <p id="reelSlideDesc">Luxury bridal transformations, glossy hair artistry, and calming skin rituals.</p>
+        <div class="reel-controls">
+          <button type="button" class="btn btn-light-outline" id="reelToggleBtn">Pause</button>
+          <button type="button" class="btn btn-light-solid" id="reelBookBtn">Book Your Visit</button>
+        </div>
+      </div>
+    </div>
+  </dialog>
+
+  <div class="visually-hidden" id="ariaAnnouncer" aria-live="polite"></div>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
