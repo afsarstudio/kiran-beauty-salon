@@ -1,5 +1,5 @@
-/* ==========================================================================
-   KIRAN BEAUTY SALON — Editorial Luxury Design System
+﻿/* ==========================================================================
+   KIRAN BEAUTY SALON â€” Editorial Luxury Design System
    Inspired by warm cream, crisp white, deep espresso & muted terracotta
    ========================================================================== */
 
@@ -27,9 +27,9 @@
   --border-dark: rgba(255, 255, 255, 0.14);
 
   /* Typography */
-  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-serif: 'Cormorant Garamond', Georgia, serif;
-  --font-script: 'Alex Brush', cursive;
+  --font-sans: var(--font-plus-jakarta), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --font-script: var(--font-alex-brush), 'Alex Brush', cursive;
 
   /* Spacing & Radius */
   --container-max: 1240px;
@@ -1876,7 +1876,7 @@ dialog::backdrop {
 }
 
 .inclusions-list li::before {
-  content: '✧';
+  content: 'âœ§';
   color: var(--accent-terracotta);
 }
 
